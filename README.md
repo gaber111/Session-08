@@ -24,6 +24,8 @@ Notes Session 8
 
 <div dir="rtl" align="right">
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-08/](https://gaber111.github.io/Session-08/)
+
 ## 🌟 نبذة عن المشروع
 
 المشروع ده عبارة عن **ملاحظات السيشن الثامن في CSS** بعد ما اتكتبت من الصفر، واتبسطت واتنسقت بشكل مناسب للتسليم الأكاديمي.
